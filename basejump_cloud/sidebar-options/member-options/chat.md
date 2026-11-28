@@ -57,7 +57,7 @@ The AI has the ability to answer questions simultaneously. Before the AI complet
 
 ## Result Output
 
-While chatting with the AI, you will generate results for your queries. These results have limitations however. You cannot generate a result over 100 MB. Results over 1 week old in your chat history are not saved. 
+While chatting with the AI, you will generate results for your queries. These results have limitations however. You cannot generate a result over 10 MB. If a query returns more than that, the AI is asked to filter the query. Results over 1 week old in your chat history are not saved. 
 
 ## Stopping a Chat
 
